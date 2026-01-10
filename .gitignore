@@ -1,0 +1,11 @@
+# Visual Studio generated files
+.vs/
+bin/
+obj/
+
+# Build outputs
+Debug/
+Release/
+
+# Windows files
+Thumbs.db
